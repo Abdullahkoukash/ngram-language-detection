@@ -2,9 +2,13 @@
 
 How much can four characters tell you about a language? This [Python notebook](LID.ipynb) learns a frequency table for each language in WiLI-2018. Given a passage, it slides a four-character window across the text and returns the three languages that best explain those fragments.
 
-![The notebook splits shqptar into shqp, hqpt, qpta and ptar, and ranks Albanian first](docs/ngrams.svg)
+![An animated four-character window slides across “Heute scheint die Sonne” while the three highest-scoring languages update after each fragment.](docs/german-windows.gif)
 
-The example above is the saved notebook output. The scores are scaled log-likelihoods. A higher score ranks ahead of a lower one. They do not express confidence percentages.
+**Follow one sentence.** The first window reads `heut`, the next reads `eute`, and the third reads `ute·` (the dot marks a space). At each step the classifier adds that fragment’s log score to every language’s running total. Common fragments can fit several languages. Watch how the ranking changes as the sentence supplies more evidence.
+
+[See the final frame without animation](docs/german-result.png) · [Inspect all 20 ranking steps](docs/example.json)
+
+These are scores computed from the WiLI-2018 training split. Higher values rank first, even when every score is negative. The values are scaled log-likelihoods, not confidence percentages.
 
 ## What the experiment found
 
@@ -25,5 +29,5 @@ A cleaned input shorter than four characters produces no windows. All languages 
 Install the notebook dependencies with `python -m pip install jupyter pandas numpy matplotlib`. Download and extract [WiLI-2018 from Zenodo](https://zenodo.org/records/841984). In [LID.ipynb](LID.ipynb), replace the original absolute paths for `labels.csv` and the four train/test text and label files. Launch `jupyter notebook LID.ipynb` and execute the cells in order. Once the frequency tables are built, try a passage before running the full evaluation:
 
 ```python
-schaetze(text_vorverarbeiten("Where does this sentence come from?"), True)
+schaetze(text_vorverarbeiten("Heute scheint die Sonne"), True)
 ```

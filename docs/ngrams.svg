@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="252" viewBox="0 0 800 252" role="img"><title>One word, four overlapping windows</title><rect width="800" height="252" rx="16" fill="#152934"/>
+<text x="32" y="42" font-family="system-ui,sans-serif" font-size="23" fill="#f7f2e7">One word, four overlapping windows</text>
+<text x="32" y="82" font-family="monospace" font-size="27" fill="#88dfca">shqptar</text>
+<rect x="32" y="105" width="98" height="42" rx="4" fill="#294b57"/>
+<text x="46" y="133" font-family="monospace" font-size="20" fill="#ffffff">shqp</text>
+<rect x="144" y="105" width="98" height="42" rx="4" fill="#294b57"/>
+<text x="158" y="133" font-family="monospace" font-size="20" fill="#ffffff">hqpt</text>
+<rect x="256" y="105" width="98" height="42" rx="4" fill="#294b57"/>
+<text x="270" y="133" font-family="monospace" font-size="20" fill="#ffffff">qpta</text>
+<rect x="368" y="105" width="98" height="42" rx="4" fill="#294b57"/>
+<text x="382" y="133" font-family="monospace" font-size="20" fill="#ffffff">ptar</text>
+<text x="32" y="185" font-family="system-ui,sans-serif" font-size="17" fill="#a5bac3">Ranked language scores in the saved run</text>
+<text x="32" y="224" font-family="monospace" font-size="17" fill="#ffce94">1  Albanisch  -0.339</text>
+<text x="278" y="224" font-family="monospace" font-size="17" fill="#ffce94">2  Nahuatl  -0.352</text>
+<text x="524" y="224" font-family="monospace" font-size="17" fill="#ffce94">3  Interlingua  -0.353</text>
+</svg>

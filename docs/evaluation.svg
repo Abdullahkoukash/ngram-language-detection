@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" role="img"><title>How often was the correct language in the top three?</title><rect width="800" height="270" rx="16" fill="#152934"/>
+<text x="32" y="42" font-family="system-ui,sans-serif" font-size="23" fill="#f7f2e7">How often was the correct language in the top three?</text>
+<text x="32" y="78" font-family="system-ui,sans-serif" font-size="16" fill="#a5bac3">Distribution across languages · 500 test passages per language</text>
+<text x="32" y="117" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">Below 80%</text>
+<rect x="180" y="99" width="12" height="22" rx="4" fill="#76d4b8"/>
+<text x="204" y="116" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">4</text>
+<text x="32" y="156" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">80 to &lt;90%</text>
+<rect x="180" y="138" width="27" height="22" rx="4" fill="#76d4b8"/>
+<text x="219" y="155" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">9</text>
+<text x="32" y="195" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">90 to &lt;95%</text>
+<rect x="180" y="177" width="66" height="22" rx="4" fill="#76d4b8"/>
+<text x="258" y="194" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">22</text>
+<text x="32" y="234" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">95–100%</text>
+<rect x="180" y="216" width="600" height="22" rx="4" fill="#76d4b8"/>
+<text x="792" y="233" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">200</text>
+</svg>

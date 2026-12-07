@@ -2,15 +2,15 @@
 <text x="32" y="42" font-family="system-ui,sans-serif" font-size="23" fill="#f7f2e7">How often was the correct language in the top three?</text>
 <text x="32" y="78" font-family="system-ui,sans-serif" font-size="16" fill="#a5bac3">Distribution across languages · 500 test passages per language</text>
 <text x="32" y="117" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">Below 80%</text>
-<rect x="180" y="99" width="12" height="22" rx="4" fill="#76d4b8"/>
-<text x="204" y="116" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">4</text>
+<rect x="180" y="99" width="10.8" height="22" rx="4" fill="#76d4b8"/>
+<text x="202.8" y="116" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">4</text>
 <text x="32" y="156" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">80 to &lt;90%</text>
-<rect x="180" y="138" width="27" height="22" rx="4" fill="#76d4b8"/>
-<text x="219" y="155" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">9</text>
+<rect x="180" y="138" width="24.3" height="22" rx="4" fill="#76d4b8"/>
+<text x="216.3" y="155" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">9</text>
 <text x="32" y="195" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">90 to &lt;95%</text>
-<rect x="180" y="177" width="66" height="22" rx="4" fill="#76d4b8"/>
-<text x="258" y="194" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">22</text>
+<rect x="180" y="177" width="59.400000000000006" height="22" rx="4" fill="#76d4b8"/>
+<text x="251.4" y="194" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">22</text>
 <text x="32" y="234" font-family="system-ui,sans-serif" font-size="17" fill="#f7f2e7">95–100%</text>
-<rect x="180" y="216" width="600" height="22" rx="4" fill="#76d4b8"/>
-<text x="792" y="233" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">200</text>
+<rect x="180" y="216" width="540.0" height="22" rx="4" fill="#76d4b8"/>
+<text x="732.0" y="233" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">200</text>
 </svg>
